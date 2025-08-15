@@ -1,0 +1,15 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+#Hero {
+    background-color:  #928c8c;
+    padding: 20px;
+}
+
+#Mission {
+    background-color:  #9e9898;
+    padding: 20px;
+}
